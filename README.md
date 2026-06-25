@@ -1,1 +1,1 @@
-# sentiment-analysis-Imdb
+# IMDb Sentiment Analysis Project
